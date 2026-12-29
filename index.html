@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Port Gulf Hollow Field Guide | Amy's Notebook</title>
+  <meta name="description" content="Amy the raptor's field guide to Port Gulf Hollow: pines, pier fish, cryptids and weather notes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <p class="kicker">B-Side Radio // Static on the Pier</p>
+    <h1>PORT GULF HOLLOW<br><span class="accent">FIELD GUIDE</span></h1>
+    <p class="lede">Hi! I am Amy. This is my notebook for the pines, the sky, the pier and whatever is lurking in the trees. Keep your claws to yourself and your hard hat on.</p>
+  </header>
+
+  <nav class="tabs" aria-label="Guide sections">
+    <a href="#sky" class="tab">Sky Log</a>
+    <a href="#pines" class="tab">Pine Notes</a>
+    <a href="#finds" class="tab">Finds</a>
+    <a href="#cryptids" class="tab">Cryptid Corner</a>
+  </nav>
+
+  <main>
+    <section id="sky" class="card">
+      <h2>Sky Log</h2>
+      <p class="tag">Weather Notes // Clear Days Only</p>
+      <p>Clear sky again. I logged it from the camp chair and it is the same empty blue all the way over the ridge. No storm cloud, no anvil top, no grumbling thunder. Good for the pier. Bad for my hopes of a dramatic photo.</p>
+      <ul class="log">
+        <li><span class="stamp">Ridge view</span> Unbroken pine canopy under a clear sky. Not one cloud to hide behind.</li>
+        <li><span class="stamp">Camp chair</span> Bare longleaf trunks against an empty blue sky. Very calm, very quiet.</li>
+        <li><span class="stamp">Sky count</span> Cloudless, again. I am starting to think the weather is hiding something.</li>
+      </ul>
+    </section>
+
+    <section id="pines" class="card">
+      <h2>Pine Notes</h2>
+      <p class="tag">Trunks, Straw and Hollows</p>
+      <p>The pines around the hollow are doing a lot of work. Some trunks are solid all the way through. Others have a hollow where something (woodpecker, raccoon, or maybe a very small cryptid) decided to move in.</p>
+      <div class="counter">
+        <span class="label">Pine-top count</span>
+        <span class="num" id="pineCount">0</span>
+        <div class="btns">
+          <button type="button" data-step="1">+1 pine</button>
+          <button type="button" data-step="-1">-1 pine</button>
+          <button type="button" id="pineReset">reset</button>
+        </div>
+      </div>
+      <ul class="log">
+        <li><span class="stamp">Solid trunk</span> Heavy, sap-smelling, zero echo when tapped.</li>
+        <li><span class="stamp">Hollow trunk</span> Knock on it and it answers back. Hollow sounds are my favorite sounds.</li>
+        <li><span class="stamp">Pine straw</span> Soft orange path of needles that crunches like a cookie. Follow it to the sandy trail.</li>
+      </ul>
+    </section>
+
+    <section id="finds" class="card">
+      <h2>Finds</h2>
+      <p class="tag">Things Picked Up On The Sandy Path</p>
+      <p>I went looking for fulgurite, which is what sand becomes when lightning hits it. Mostly I found pine straw, a bottle cap and one very confident crab. No glassy tubes yet. A storm would help, but the sky refuses.</p>
+      <ul class="checklist">
+        <li><label><input type="checkbox"> Sandy path walked</label></li>
+        <li><label><input type="checkbox"> Pine straw collected for the garden</label></li>
+        <li><label><input type="checkbox"> Fulgurite found</label></li>
+        <li><label><input type="checkbox"> Storm cloud spotted (none yet)</label></li>
+      </ul>
+    </section>
+
+    <section id="cryptids" class="card">
+      <h2>Cryptid Corner</h2>
+      <p class="tag">Unconfirmed // Probably Pine Shadows</p>
+      <p>Every good hollow needs a rumor. Some folks in town swear something red-eyed sits in the trees after dark. I have a field guide entry for it, a blurry drawing, and a strong feeling it is a owl with opinions. I keep looking anyway.</p>
+      <p class="small">A note on respect: where stories come from living Indigenous traditions, I treat them with care, not as monsters to hunt.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Logged by Amy from the Futuro house on the beach. Radio every night on B-Side.</p>
+    <p><a href="https://amys.town" target="_blank" rel="noopener">amys.town</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
